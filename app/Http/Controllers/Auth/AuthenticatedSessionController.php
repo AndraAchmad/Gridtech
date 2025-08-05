@@ -19,20 +19,24 @@ class AuthenticatedSessionController extends Controller
         return view('auth.login');
     }
 
-    /**
-     * Handle an incoming authentication request.
-     */
-   public function store(LoginRequest $request): RedirectResponse
+public function store(LoginRequest $request): RedirectResponse
 {
     $request->authenticate();
+
     $request->session()->regenerate();
 
-    return redirect('/')->with('success', 'Berhasil login!');
+    // Cek peran pengguna setelah login
+    $user = $request->user();
 
+    // Pastikan nama kolom peran Anda benar ('usertype' atau 'role')
+    if ($user->usertype === 'admin') {
+        // Jika admin, arahkan ke dashboard admin
+        return redirect()->intended(route('admin.dashboard', absolute: false));
+    }
+
+    // Jika user biasa, arahkan ke halaman tracking
+    return redirect()->intended(route('tracking', absolute: false));
 }
-
-
-
 
     /**
      * Destroy an authenticated session.

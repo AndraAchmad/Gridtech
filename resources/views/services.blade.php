@@ -1,68 +1,35 @@
-@extends('layouts.app')
+@extends('layouts.public')
+@section('title', 'Layanan Gridtech')
 
 @section('content')
-<section class="services-banner position-relative">
-    <img src="\images\services.png" alt="Our Services Banner" class="img-fluid w-100" style="height: 400px; object-fit: cover;">
-    <div class="banner-text position-absolute top-50 start-50 translate-middle text-white text-center">
-       <h1 class="fw-bold" style="font-size: 3.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.8);">Our Services</h1>
-        <p class="mt-2" style="font-size: 1.2rem; color: #fff; text-shadow: 1px 1px 5px rgba(0,0,0,0.7);">We offer the best care for your furry friends!</p>
-    </div>
-</section>
-
-
-<section class="py-5 bg-light flex-grow-1">
-    <div class="container">
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card h-100 shadow-sm">
-                    <img src="\images\services.png" class="card-img-top" alt="Health Check">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Pemeriksaan Kesehatan Umum</h5>
-                        <p class="card-text">Cek kesehatan menyeluruh untuk memastikan hewan peliharaan Anda tetap sehat.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 shadow-sm">
-                    <img src="\images\services.png" class="card-img-top" alt="Vaksinasi">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Vaksinasi</h5>
-                        <p class="card-text">Perlindungan lengkap dari berbagai penyakit menular.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 shadow-sm">
-                    <img src="\images\services.png" class="card-img-top" alt="Sterilisasi">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Sterilisasi</h5>
-                        <p class="card-text">Proses aman untuk mencegah kehamilan tidak diinginkan.</p>
-                    </div>
-                </div>
-            </div>
+<section class="py-12 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold text-gray-800 mb-4">Layanan & Solusi Kami</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Kami menyediakan serangkaian layanan komprehensif untuk memenuhi semua kebutuhan produksi Anda.</p>
         </div>
-
-        <div class="row g-4 mt-4">
-            <div class="col-md-4 offset-md-2">
-                <div class="card h-100 shadow-sm">
-                    <img src="\images\services.png" class="card-img-top" alt="Perawatan Gigi">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Perawatan Gigi</h5>
-                        <p class="card-text">Menjaga kebersihan dan kesehatan gigi hewan peliharaan Anda.</p>
-                    </div>
-                </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="border border-gray-200 rounded-lg p-6 text-center hover:shadow-xl transition-shadow">
+                <i class="fas fa-battery-full fa-3x text-blue-600 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2">Produksi Baterai Kustom</h3>
+                <p class="text-gray-600">Desain dan produksi baterai lithium-ion sesuai spesifikasi unik Anda, dari prototipe hingga produksi massal.</p>
             </div>
-            <div class="col-md-4">
-                <div class="card h-100 shadow-sm">
-                    <img src="\images\services.png" class="card-img-top" alt="Penitipan Hewan">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Penitipan Hewan</h5>
-                        <p class="card-text">Tempat aman dan nyaman saat Anda bepergian.</p>
-                    </div>
-                </div>
+            <div class="border border-gray-200 rounded-lg p-6 text-center hover:shadow-xl transition-shadow">
+                <i class="fas fa-tools fa-3x text-blue-600 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2">Instalasi & Integrasi Sistem</h3>
+                <p class="text-gray-600">Tim ahli kami memastikan instalasi yang mulus dan integrasi penuh dengan sistem yang ada di lokasi Anda.</p>
+            </div>
+            <div class="border border-gray-200 rounded-lg p-6 text-center hover:shadow-xl transition-shadow">
+                <i class="fas fa-truck fa-3x text-blue-600 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2">Logistik & Pengiriman Global</h3>
+                <p class="text-gray-600">Jaringan logistik kami yang efisien memastikan pengiriman produk Anda tepat waktu dan aman ke seluruh dunia.</p>
+            </div>
+            <div class="border border-gray-200 rounded-lg p-6 text-center hover:shadow-xl transition-shadow">
+                <i class="fas fa-headset fa-3x text-blue-600 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-2">Dukungan Purna Jual</h3>
+                <p class="text-gray-600">Layanan dukungan teknis dan pemeliharaan untuk memastikan operasional Anda berjalan tanpa kendala.</p>
             </div>
         </div>
     </div>
 </section>
-
 @endsection
